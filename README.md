@@ -4,7 +4,7 @@ Corbel Group is a professional services company with three businesses: engineeri
 
 I worked through the data, found three reasons the margin fell, and wrote a one-page recommendation for the CEO.
 
-*This started as a take-home case study for an analyst role. I've changed the company, names, region and currency, and scaled every amount by the same factor. The percentages, findings and recommendation are exactly as I found them.*
+*This started as a take-home case study. I've changed the company, names, region and currency, and scaled every amount by the same factor. The percentages, findings and recommendation are exactly as I found them.*
 
 ## What I found
 
