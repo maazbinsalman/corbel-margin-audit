@@ -1,0 +1,5 @@
+output/
+*.db
+*.csv
+*.zip
+__pycache__/
